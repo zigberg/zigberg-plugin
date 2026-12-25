@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a bug, crash, or compatibility issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Please include your environment details below and omit any secrets or proprietary code.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: What happened vs. what you expected?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open...
+        2. Run / edit...
+        3. Observe...
+    validations:
+      required: true
+  - type: input
+    id: ide
+    attributes:
+      label: JetBrains IDE & Version
+      placeholder: "e.g. CLion 2026.2.6"
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: ZigBerg Version
+      placeholder: "e.g. 2026.1.0-preview.1"
+    validations:
+      required: true
+  - type: input
+    id: zig_version
+    attributes:
+      label: Zig & ZLS Versions
+      placeholder: "e.g. Zig 0.16.0 / ZLS 0.16.0 (optional: Rig)"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (x86_64)
+        - Linux (ARM64)
+        - Windows (x86_64)
+        - Windows (WSL)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Screenshots
+      description: Optional excerpts from `Help | Show Log` or the ZLS debug log.
+      render: text

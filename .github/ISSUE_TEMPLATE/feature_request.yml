@@ -1,0 +1,29 @@
+name: Feature Request
+description: Suggest a new feature or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What workflow or use case is missing or inconvenient?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How would you like ZigBerg to handle this?
+    validations:
+      required: true
+  - type: input
+    id: ide
+    attributes:
+      label: IDE & Zig Version
+      placeholder: "e.g. CLion 2026.2, Zig 0.16.0"
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Optional screenshots, examples, or references.
